@@ -2,9 +2,9 @@ name: Frontend Cl
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
   pull_request:
-    branches: [main, master]
+    branches: [main]
 
 jobs:
   build:
@@ -12,7 +12,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: kojoServiceFrontEnd/book-catalog
+        working-directory: book-catalog
 
     steps:
       - name: Checkout repository
