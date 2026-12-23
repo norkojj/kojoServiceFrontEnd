@@ -52,6 +52,8 @@ return;
       price: Number(price),
     };
 
+    console.log("Sending book:", bookData);
+
     const url = isEditing
       ? `http://localhost:8080/books/${book.id}`
       : "http://localhost:8080/books";
